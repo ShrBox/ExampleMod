@@ -1,6 +1,6 @@
-# LeviLamina Mod Template
+# ExampleMod
 
-Mod Template for LeviLamina
+Example Mod for LeviLamina
 
 ## Usage
 
